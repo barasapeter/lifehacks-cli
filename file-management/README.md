@@ -26,7 +26,7 @@ Designed for large file collections, especially when preparing files for externa
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/lifehacks-cli.git
+git clone https://github.com/barasapeter/lifehacks-cli.git
 ```
 
 Navigate to the utility directory:
