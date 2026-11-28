@@ -6,7 +6,7 @@ from pathlib import Path
 SOURCE = Path.home() / "Pictures"
 OUTPUT = SOURCE
 MAX_SIZE = 1 * 1024**3
-DRY_RUN = False
+DRY_RUN = True
 
 
 def collect_files(source, output):
